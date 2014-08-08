@@ -31,4 +31,4 @@ System.out.println(XmlUtils.marshaltoString(documentPart.getJaxbElement(), true,
 wordMLPackage.save(new java.io.File("data/Docx4jBookmarkDeleted.docx"));
 ```
 
-**Download** [Source Code]()
+**Download** [Source Code](https://github.com/asposemarketplace/Aspose_Java_for_Docx4j/releases/download/Words-vs-docx4j-1.0/Delete.Bookmarks.Aspose.Words.vs.Docx4j.zip)

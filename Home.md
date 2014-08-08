@@ -3,11 +3,13 @@
 Project Aspose Java for Docx4j shows how different functionalities can be achieved using Aspose Java APIs in comparison with Docx4j. Below are some code comparisons and features of Aspose that are not available in Docx4j.
 
 **Feature Comparisons**
+
 * [Aspose.Words vs docx4j](https://github.com/asposemarketplace/Aspose_Java_for_Docx4j/wiki/Aspose.Words-vs-Docx4j)
 * Aspose.Cells vs xlsx4j
 * Aspose.Slides vs pptx4j
 
 **More Features of Aspose**
+
 * Missing Feature of docx4j in Aspose
 * Missing Feature of xlsx4j in Aspose
 * Missing Feature of pptx4j in Aspose

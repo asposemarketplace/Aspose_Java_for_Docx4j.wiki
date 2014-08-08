@@ -39,4 +39,4 @@ Hyperlink h = MainDocumentPart.hyperlinkToBookmark(bookmarkName, "link to bookma
 wordMLPackage.getMainDocumentPart().addParagraphOfText("some text").getContent().add(h);
 ```
 
-**Download** [Source Code](https://github.com/asposemarketplace/Aspose_Java_for_Docx4j/releases/download/Words-vs-docx4j-1.0/Add.Bookmarks.Aspose.Words.vs.Docx4j.zip)
+**Download** [Source Code](https://asposejavadocx4j.codeplex.com/downloads/get/887325)

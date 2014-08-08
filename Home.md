@@ -2,8 +2,7 @@
 
 Project Aspose Java for Docx4j shows how different functionalities can be achieved using Aspose Java APIs in comparison with Docx4j. Below are some code comparisons and features of Aspose that are not available in Docx4j.
 
-**Aspose.Words vs Docx4j**
-* [Code Comparison for Common Features in **Aspose.Words** and **Docx4j**]()
+**[Aspose.Words vs Docx4j]()**
 
 These examples are helpful for developers who want to compare Docx4j with Aspose OR migrate from Docx4j to Aspose.
 

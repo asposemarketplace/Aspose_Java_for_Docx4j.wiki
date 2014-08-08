@@ -13,6 +13,6 @@ Examples for code comparison in Aspose.Words and Docx4j:
 
 ***
 
-**Download:** [Sample Code](https://github.com/asposemarketplace/Aspose_Java_for_Docx4j/archive/Words-vs-docx4j-1.0.zip)
+**Download:** [Sample Code](https://asposejavadocx4j.codeplex.com/downloads/get/887329)
 
 [For More Examples, Please Visit **Aspose Docs**](http://www.aspose.com/docs/display/wordsjava/Programmers+Guide)

@@ -6,7 +6,7 @@ Project Aspose Java for Docx4j shows how different functionalities can be achiev
 
 * [Aspose.Words vs docx4j](https://github.com/asposemarketplace/Aspose_Java_for_Docx4j/wiki/Aspose.Words-vs-Docx4j)
 * Aspose.Cells vs xlsx4j
-* Aspose.Slides vs pptx4j
+* [Aspose.Slides vs pptx4j](https://github.com/asposemarketplace/Aspose_Java_for_Docx4j/wiki/Aspose.Slides-vs-PPTX4j)
 
 **More Features of Aspose**
 

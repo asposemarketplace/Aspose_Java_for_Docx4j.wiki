@@ -11,7 +11,7 @@ Project Aspose Java for Docx4j shows how different functionalities can be achiev
 **More Features of Aspose**
 
 * Missing Feature of docx4j in Aspose
-* Missing Feature of xlsx4j in Aspose
+* [Missing Feature of xlsx4j in Aspose](https://github.com/asposemarketplace/Aspose_Java_for_Docx4j/wiki/Missing-Feature-of-xlsx4j-in-Aspose)
 * Missing Feature of pptx4j in Aspose
 
 These examples are helpful for developers who want to compare Docx4j with Aspose OR migrate from Docx4j to Aspose.

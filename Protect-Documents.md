@@ -2,21 +2,10 @@
 
 ```
 Document doc = new Document("data/document.doc");
-DocumentBuilder builder = new DocumentBuilder(doc);
-
-//Shows how to access the current node in a document builder.
-Node curNode = builder.getCurrentNode();
-Paragraph curParagraph = builder.getCurrentParagraph();
-
-// Shows how to move a cursor position to a specified node.
-builder.moveTo(doc.getFirstSection().getBody().getLastParagraph());
-
-// Shows how to move a cursor position to the beginning or end of a document.
-builder.moveToDocumentEnd();
-builder.writeln("This is the end of the document.");
-
-builder.moveToDocumentStart();
-builder.writeln("This is the beginning of the document.");
+doc.protect(ProtectionType.READ_ONLY);
+// doc.protect(ProtectionType.ALLOW_ONLY_COMMENTS);
+// doc.protect(ProtectionType.ALLOW_ONLY_FORM_FIELDS);
+// doc.protect(ProtectionType.ALLOW_ONLY_REVISIONS);
 ```
 
 **Download** [Source Code](https://asposejavadocx4j.codeplex.com/downloads/get/920057)

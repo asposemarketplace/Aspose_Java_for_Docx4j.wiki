@@ -24,4 +24,4 @@ workbook.save("AsposeTotal.xls");
 
 **Download** [Source Code](https://asposejavadocx4j.codeplex.com/downloads/get/908679)
 
-For More Examples, Please Visit [Aspose Docs](http://www.aspose.com/docs/display/wordsjava/Programmers+Guide)
+For More Examples, Please Visit [Aspose Docs](http://www.aspose.com/docs/display/cellsjava/Programmers+Guide)

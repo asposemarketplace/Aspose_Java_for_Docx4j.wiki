@@ -13,6 +13,7 @@ IAutoShape ashp = sld.getShapes().addAutoShape(ShapeType.Rectangle, 150, 75, 150
 //Add ITextFrame to the Rectangle
 ashp.addTextFrame("Hello World");
 ```
+[![Download](https://cloud.githubusercontent.com/assets/4299380/6079154/3820b350-ae23-11e4-96b8-0a8f39dd2dde.png)](https://asposejavadocx4j.codeplex.com/releases) [**Download Example Code**](https://asposejavadocx4j.codeplex.com/downloads/get/1427080)
 
 ### PPTX4j
 
